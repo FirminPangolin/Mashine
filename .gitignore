@@ -1,6 +1,8 @@
 # Gradle
 .gradle/
 **/build/
+docs/.obsidian/
+assets/assets.txt
 gradle-app.setting
 
 # IntelliJ IDEA
